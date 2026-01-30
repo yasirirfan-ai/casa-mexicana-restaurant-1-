@@ -1,0 +1,8 @@
+
+{
+  "name": "Casa Mexicana Restaurant",
+  "description": "A vibrant, authentic Mexican restaurant website featuring 33 years of tradition, full menu, and real customer reviews from Florence, AL.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
